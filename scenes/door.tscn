@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3 uid="uid://dxj5twj1hjhi8"]
+
+[ext_resource type="Texture2D" uid="uid://d0bpyxeu2vk76" path="res://assets/retro-door.png" id="1_hpvv5"]
+[ext_resource type="Script" uid="uid://dh45741qjkne8" path="res://scripts/door.gd" id="1_uvdjg"]
+[ext_resource type="AudioStream" uid="uid://bmw73iid307kc" path="res://assets/coinSmall.wav" id="3_83dcw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uvdjg"]
+size = Vector2(8, 8)
+
+[node name="Door" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_uvdjg")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_hpvv5")
+hframes = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_uvdjg")
+
+[node name="DoorSFX" type="AudioStreamPlayer2D" parent="."]
+process_mode = 3
+stream = ExtResource("3_83dcw")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

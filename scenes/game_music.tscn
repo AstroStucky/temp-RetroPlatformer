@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://bbs46vq76u0dw"]
+
+[ext_resource type="AudioStream" uid="uid://wkaxxemp8fy0" path="res://assets/jazzy-retro.wav" id="1_ifwox"]
+[ext_resource type="Script" uid="uid://ba6qyhmfq752m" path="res://scripts/game_music.gd" id="2_vlhfq"]
+
+[node name="GameMusic" type="AudioStreamPlayer"]
+process_mode = 3
+stream = ExtResource("1_ifwox")
+autoplay = true
+script = ExtResource("2_vlhfq")
+
+[connection signal="finished" from="." to="." method="_on_finished"]

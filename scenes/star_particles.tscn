@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://d1f0htnmxehvm"]
+
+[ext_resource type="Texture2D" uid="uid://bl783wxo2tk8s" path="res://assets/retro-star.png" id="1_0fmnf"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_c4w8v"]
+particle_flag_disable_z = true
+direction = Vector3(0, 0, 0)
+spread = 180.0
+initial_velocity_min = 20.0
+initial_velocity_max = 20.0
+gravity = Vector3(0, 0, 0)
+
+[node name="StarParticles" type="GPUParticles2D"]
+z_index = 1
+emitting = false
+amount = 5
+texture = ExtResource("1_0fmnf")
+lifetime = 0.4
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_c4w8v")
