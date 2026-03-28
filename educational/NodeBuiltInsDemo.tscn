@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cdjqy8dernfpf"]
+
+[ext_resource type="Script" uid="uid://lax8aim1neg8" path="res://educational/NodeBuiltIns.gd" id="1_pfw81"]
+
+[node name="Root" type="Node" unique_id=2063068286]
+script = ExtResource("1_pfw81")
+
+[node name="ChildOne" type="Node" parent="." unique_id=286247393]
+script = ExtResource("1_pfw81")
+
+[node name="Grandchild" type="Node" parent="ChildOne" unique_id=575668928]
+script = ExtResource("1_pfw81")
+
+[node name="ChildTwo" type="Node" parent="." unique_id=1618070558]
+script = ExtResource("1_pfw81")
